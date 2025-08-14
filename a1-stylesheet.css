@@ -1,0 +1,197 @@
+body {
+    background-color: lightblue;
+}
+
+.box {
+    width: 1380px;
+    height: 500px;
+    background-color: #f0f0f0;
+    text-align: center;
+    line-height: 400px;
+    margin-left: 100px;
+    margin-right: 50px;
+    margin-top: 40px;
+}
+
+.container {
+    text-align: center;
+}
+
+h1 {
+    margin-top: 70px;
+    font-size: 60px;
+    color: #3c1460;
+}
+
+.box-text {
+    position: absolute;
+    top: 5%;
+    left: 550px;
+    font-size: 25px;
+    color: #3c1460;
+}
+
+.ranges {
+    margin-top: -350px;
+    margin-bottom: 20px;
+}
+
+.started {
+    margin-top: -190px;
+    margin-left: 110px;
+    width: 60px;
+}
+
+.Start {
+    width: 90px;
+    height: 40px;
+    font-size: 16px;
+    background-origin: padding-box;
+    border-radius: 10px;
+    background-color: rgba(33, 49, 49, 0.127);
+    box-sizing: border-box;
+    margin-left: 45px;
+    margin-top: 20px;
+    background-color: #33539C;
+}
+
+.box2 {
+    width: 900px;
+    height: 1000px;
+    background-color: #f0f0f0;
+    text-align: center;
+    line-height: 400px;
+    margin-left: -400px;
+    margin-right: 50px;
+    margin-top: 60px;
+}
+
+.recordbox {
+    width: 300px;
+    height: 1000px;
+    background-color: #f0f0f0;
+    text-align: center;
+    line-height: 400px;
+    margin-left: 910px;
+    margin-right: 50px;
+    margin-top: -440px;
+}
+
+.container2 {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.recordbox {
+    margin-top: 40px;
+}
+
+h3 {
+    margin-top: 70px;
+    font-size: 60px;
+    color: #3c1460;
+    margin-left: 385px;
+
+}
+
+.box2 {
+    width: 870px;
+
+    height: 500px;
+
+    background-color: #f0f0f0;
+
+    text-align: center;
+
+    line-height: 400px;
+
+    margin-left: 50px;
+
+    margin-right: 50px;
+
+    margin-top: 40px;
+
+}
+
+.box-text2 {
+
+
+
+    top: 10%;
+    left: 250px;
+    font-size: 40px;
+    color: #3c1460;
+
+}
+
+.check {
+    width: 90px;
+    height: 40px;
+    font-size: 16px;
+    background-origin: padding-box;
+    border-radius: 10px;
+    background-color: rgba(33, 49, 49, 0.127);
+    box-sizing: border-box;
+    margin-left: 45px;
+    margin-top: 20px;
+    background-color: #33539C;
+
+
+}
+
+.recordbox {
+
+
+    position: absolute;
+    width: 400px;
+
+    height: 500px;
+
+    background-color: #f0f0f0;
+
+    text-align: center;
+
+    line-height: 400px;
+
+    margin-left: 900px;
+
+    margin-right: 50px;
+
+    margin-top: -600px;
+
+}
+
+.recordboxtext {
+
+
+
+    left: 1040px;
+    font-size: 30px;
+    color: #3c1460;
+    margin-top: -170px;
+}
+
+.guessing {
+
+    margin-top: -200px;
+}
+
+
+
+
+#guess {
+    height: 30px;
+    background-origin: padding-box;
+    border-radius: 10px;
+    margin-top: -100px;
+}
+
+.attempts {
+    margin-top: -50px;
+}
+
+.recordguessnew {
+    margin-top: -400px;
+}

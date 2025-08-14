@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<script rel="jls" src="function.js" defer></script>
+<link rel="stylesheet" href="a1-stylesheet.css">
+
+
+<head>
+    <title>Guessing the number game</title>
+</head>
+
+<body>
+    <div class="container">
+        <h1>Guessing the number game</h1>
+
+        <div class="box" id="rangepage">
+            <div class="box-text">
+                <h2>Select a range of numbers</h2>
+                <div class="ranges">
+                    <div class="ranges">
+                        <input type="radio" name="range" id="range10" value="10" onchange="disable()">
+                        <label for="range10">10</label>
+
+                        <input type="radio" name="range" id="range100" value="100" onchange="disable()">
+                        <label for="range100">100</label>
+
+                        <input type="radio" name="range" id="range1000" value="1000" onchange="disable()">
+                        <label for="range1000">1000</label>
+                    </div>
+
+                    <div class="started">
+                        <button class="Start" id="startButton" disabled>Start</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="box2" id="secondBox" style="display: none;">
+            <div class="box-text2">
+                <h>Enter a number between 1 and <span id="max"></span></h>
+            </div>
+            <div class="guessing">
+                <label for="guess">Guess:</label>
+                <input type="number" id="input" name="guess" required>
+                <button class="check" id="check"> Check </button>
+            </div>
+
+            <div class="recordbox">
+                <div class="recordboxtext">
+                    <h4>Guessing record</h4>
+                    <p class="recordguessnew" id="guesslist"></p>
+                    <div class="attempts">Number of attempts: <span id="numberofguesses"></span></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+
+</html>
